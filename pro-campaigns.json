@@ -1,6 +1,9 @@
 {
   "schemaVersion": 1,
   "productID": "com.egometra.app.pro",
+  "holidayTrial": {
+    "activationStartsAt": "2026-12-23T20:26:02Z"
+  },
   "platforms": {
     "ios": {
       "enabled": true,
